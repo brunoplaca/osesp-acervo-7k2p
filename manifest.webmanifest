@@ -1,7 +1,7 @@
 {
   "name": "Catálogo Osesp",
   "short_name": "Osesp",
-  "description": "Catálogo de programas de concerto da Osesp, temporadas 2024–2026.",
+  "description": "Catálogo de programas de concerto da Osesp, temporadas 2024–2027.",
   "lang": "pt-BR",
   "start_url": "./",
   "scope": "./",
